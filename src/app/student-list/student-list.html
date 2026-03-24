@@ -1,0 +1,18 @@
+
+<h2>Student List</h2>
+<table border="1" cellpadding="10">
+  <tr>
+    <th>Name</th>
+    <th>Course</th>
+    <th>Marks</th>
+    <th>Grade</th>
+  </tr>
+  <tr *ngFor="let student of students">
+    <td>{{ student.name }}</td>
+    <td>{{ student.course }}</td>
+    <td>{{ student.marks }}</td>
+    <td [ngClass]="getGradeClass(student.grade)">
+      {{ student.grade }}
+    </td>
+  </tr>
+</table>

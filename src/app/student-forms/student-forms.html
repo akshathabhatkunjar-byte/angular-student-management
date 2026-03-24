@@ -1,0 +1,12 @@
+<h1>Student Form</h1>
+<div class="name">
+    Name: <input type="text" [(ngModel)]="name"/>
+</div>
+<div class="course">
+    Course: <input type="text" [(ngModel)]="course"/>
+</div>
+<div class="mark">
+    Mark out of 100: <input type="number" [(ngModel)]="marks"/>
+</div>
+<button (click)="submitForm()">Submit</button>
+

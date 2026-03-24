@@ -1,0 +1,9 @@
+<!-- * Task 7 - Create an Angular application for student management.
+● Include a Student form component with fields for Name, Course, and Total Mark
+out of 100.
+● Add a submit button to receive and submit student details.
+● Display the submitted student details on a Student list component.
+● Calculate and display the student's grade based on the mark provided.
+● Apply a color code to the student's grade based on the grade achieved -->
+<app-student-forms (studentAdded)="addStudent($event)"></app-student-forms>
+<app-student-list [students]="students"></app-student-list>
